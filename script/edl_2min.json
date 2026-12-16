@@ -1,0 +1,283 @@
+[
+  {
+    "id": "S1",
+    "type": "footage",
+    "source": "02_glove_box",
+    "src_in": 1.0,
+    "src_out": 6.5,
+    "start": 0.0,
+    "end": 5.5,
+    "text": [
+      "Resit servis bersepah LAGI?"
+    ],
+    "sfx": [
+      "boom"
+    ],
+    "vo": "Resit servis, roadtax, insurans… semua bersepah dalam dashboard kereta?",
+    "vo_at": 0.0,
+    "vo_len": 5.57
+  },
+  {
+    "id": "S2",
+    "type": "footage",
+    "source": "01_windshield_receipt",
+    "src_in": 4.0,
+    "src_out": 10.0,
+    "start": 5.5,
+    "end": 11.5,
+    "text": [
+      "Servis terakhir bila?",
+      "Roadtax tamat bila?"
+    ],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Tak ingat bila last servis. Roadtax pun dah nak tamat.",
+    "vo_at": 5.85,
+    "vo_len": 3.93
+  },
+  {
+    "id": "S3",
+    "type": "footage",
+    "source": "05_smartphone_studio",
+    "src_in": 8.0,
+    "src_out": 12.0,
+    "start": 11.5,
+    "end": 15.5,
+    "text": [
+      "Kenalkan SmartRoda"
+    ],
+    "sfx": [
+      "whoosh",
+      "boom"
+    ],
+    "vo": "Kenalkan… SmartRoda.",
+    "vo_at": 11.85,
+    "vo_len": 1.68
+  },
+  {
+    "id": "A1",
+    "type": "app_screen",
+    "source": "A1_01_splash",
+    "src_in": null,
+    "src_out": null,
+    "start": 15.5,
+    "end": 20.0,
+    "text": [],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Aplikasi moden untuk setiap pemilik kenderaan.",
+    "vo_at": 15.85,
+    "vo_len": 2.74
+  },
+  {
+    "id": "S4",
+    "type": "footage",
+    "source": "06_holo_ui_vehicles",
+    "src_in": 1.0,
+    "src_out": 9.0,
+    "start": 20.0,
+    "end": 28.0,
+    "text": [
+      "Kereta - Motor - Skuter. Satu app."
+    ],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Kereta, motor, skuter — semua kenderaan anda, urus dalam satu aplikasi.",
+    "vo_at": 20.35,
+    "vo_len": 5.29
+  },
+  {
+    "id": "A2",
+    "type": "app_screen",
+    "source": "A2_02_dashboard",
+    "src_in": null,
+    "src_out": null,
+    "start": 28.0,
+    "end": 37.0,
+    "text": [],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Buka sahaja dashboard, terus nampak status penting. Servis seterusnya, roadtax, insurans — sekali pandang.",
+    "vo_at": 28.35,
+    "vo_len": 6.75
+  },
+  {
+    "id": "A3",
+    "type": "app_screen",
+    "source": "A3_03_senarai",
+    "src_in": null,
+    "src_out": null,
+    "start": 37.0,
+    "end": 46.0,
+    "text": [],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Ada kereta dan motosikal? Senarai kenderaan simpan semuanya, lengkap dengan nombor plat dan mileage terkini.",
+    "vo_at": 37.35,
+    "vo_len": 6.17
+  },
+  {
+    "id": "A4",
+    "type": "app_screen",
+    "source": "A4_04_pasport",
+    "src_in": null,
+    "src_out": null,
+    "start": 46.0,
+    "end": 56.0,
+    "text": [],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Pasport Kenderaan pula simpan sejarah lengkap — servis, roadtax, odometer, ikut garis masa. Nak jual kereta? Eksport terus ke PDF.",
+    "vo_at": 46.35,
+    "vo_len": 8.91
+  },
+  {
+    "id": "S5",
+    "type": "footage",
+    "source": "07_holo_panels",
+    "src_in": 0.0,
+    "src_out": 10.5,
+    "start": 56.0,
+    "end": 66.5,
+    "text": [
+      "Minyak",
+      "Tayar",
+      "Bateri",
+      "Insurans",
+      "Belanja"
+    ],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Minyak, tayar, bateri, insurans, belanja… semua direkod, semua dalam satu tempat.",
+    "vo_at": 56.35,
+    "vo_len": 6.08
+  },
+  {
+    "id": "A5",
+    "type": "app_screen",
+    "source": "A5_05_servis",
+    "src_in": null,
+    "src_out": null,
+    "start": 66.5,
+    "end": 75.5,
+    "text": [],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Rekod servis dan mileage. SmartRoda ingatkan anda bila tiba masa servis seterusnya.",
+    "vo_at": 66.85,
+    "vo_len": 5.25
+  },
+  {
+    "id": "A6",
+    "type": "app_screen",
+    "source": "A6_06_belanja",
+    "src_in": null,
+    "src_out": null,
+    "start": 75.5,
+    "end": 84.5,
+    "text": [],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Pantau perbelanjaan bulanan dan tahunan. Minyak, tol, servis — tahu ke mana duit anda pergi.",
+    "vo_at": 75.85,
+    "vo_len": 5.98
+  },
+  {
+    "id": "S6",
+    "type": "footage",
+    "source": "04_woman_notification",
+    "src_in": 3.0,
+    "src_out": 10.0,
+    "start": 84.5,
+    "end": 91.5,
+    "text": [
+      "PERINGATAN: Servis dalam 7 hari"
+    ],
+    "sfx": [
+      "whoosh",
+      "chime@0.8"
+    ],
+    "vo": "Dan bila tarikh penting makin dekat…",
+    "vo_at": 84.85,
+    "vo_len": 1.79
+  },
+  {
+    "id": "A7",
+    "type": "app_screen",
+    "source": "A7_notifikasi",
+    "src_in": null,
+    "src_out": null,
+    "start": 91.5,
+    "end": 98.5,
+    "text": [],
+    "sfx": [
+      "chime@0.4",
+      "chime@1.6"
+    ],
+    "vo": "anda terima peringatan melalui aplikasi dan emel. Tak ada lagi terlepas tarikh.",
+    "vo_at": 91.85,
+    "vo_len": 4.5
+  },
+  {
+    "id": "S7",
+    "type": "footage",
+    "source": "03_family_phones",
+    "src_in": 0.0,
+    "src_out": 4.0,
+    "start": 98.5,
+    "end": 102.5,
+    "text": [
+      "Untuk seisi keluarga"
+    ],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "Untuk seisi keluarga…",
+    "vo_at": 98.85,
+    "vo_len": 1.47
+  },
+  {
+    "id": "S8",
+    "type": "footage",
+    "source": "08_aerial_depot",
+    "src_in": 4.0,
+    "src_out": 12.0,
+    "start": 102.5,
+    "end": 110.5,
+    "text": [
+      "...sampai ke armada syarikat"
+    ],
+    "sfx": [
+      "whoosh"
+    ],
+    "vo": "sampai ke syarikat dengan berpuluh kenderaan.",
+    "vo_at": 102.85,
+    "vo_len": 2.46
+  },
+  {
+    "id": "A8",
+    "type": "app_screen",
+    "source": "A8_endcard",
+    "src_in": null,
+    "src_out": null,
+    "start": 110.5,
+    "end": 120.0,
+    "text": [],
+    "sfx": [
+      "whoosh",
+      "boom"
+    ],
+    "vo": "SmartRoda. Urus Kenderaan, Lebih Mudah. Muat turun di App Store dan Google Play, atau layari smartroda.com.",
+    "vo_at": 110.85,
+    "vo_len": 7.6
+  }
+]
