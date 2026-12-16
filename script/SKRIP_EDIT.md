@@ -1,6 +1,6 @@
 # SmartRoda — Skrip Edit HyperFrames 2 Minit (Bahasa Melayu)
 
-**Status:** PREVIEW sahaja, belum render final.
+**Status:** FINAL dirender — `final/SmartRoda_Promo_2min_FINAL_1080p.mp4` (1920×1080, 24 fps, 120 s, −14 LUFS).
 **Tempoh:** 120 s · **Nisbah:** 16:9 · **Tagline:** *Urus Kenderaan. Lebih Mudah.*
 **Versi 53 s yang lama** ada dalam sejarah git (commit sebelum ini).
 
@@ -57,7 +57,7 @@ Alternatif A/B: *"Bila kali terakhir kereta anda servis? Tak ingat? Sama."*
 | S8 | 102.5–110.5 | Klip 08 drone depot (4.0–12.0) | …sampai ke armada syarikat | Logo terbakar dalam klip pada ~108 s | Whoosh | …sampai ke syarikat dengan berpuluh kenderaan. |
 | A8 | 110.5–120.0 | **End card**: hero + bar CTA (App Store / Google Play / smartroda.com) | Semua Kenderaan Anda. Satu Aplikasi. | Hero push-in, butang "Cuba SmartRoda Hari Ini" pulse | Logo sting | SmartRoda. Urus Kenderaan, Lebih Mudah. Muat turun di App Store dan Google Play, atau layari smartroda.com. |
 
-Muzik: corporate-tech uplifting 100–110 BPM, duck −12 dB bawah VO (belum ada dalam preview).
+Muzik: ElevenLabs `eleven_music_v2_5`, instrumental 105 BPM, 120 s (`assets/audio/music_bed_120s.mp3`), auto-duck (sidechain) bawah VO.
 
 ---
 
@@ -79,6 +79,8 @@ Dibina dalam **dua bahagian** dengan gaya `blockframe` yang sama, kemudian dican
 ---
 
 ## 7. Fail
+- `final/SmartRoda_Promo_2min_FINAL_1080p.mp4` — **VIDEO FINAL**
+- `scripts/build_final.py` — penjana video final
 - `preview/SmartRoda_PREVIEW_2min_480p.mp4` — preview 120 s dengan VO + SFX sintetik (tiada muzik)
 - `preview/SmartRoda_PREVIEW_roughcut_480p.mp4` — rough cut 53 s (lama)
 - `script/edl_2min.json` — EDL mesin
